@@ -3,10 +3,10 @@
     "decisions": [
       {
         "change_id": "02006R0765-20261015",
-        "classification": "out_of_scope_other",
-        "comment": "OK",
-        "decided_at": "2026-11-10T07:23:06.722854+00:00",
-        "decision_id": "decision-0ecf5cd474584671b64f0aa40c453b8b",
+        "classification": "out_of_scope_counterparty_list",
+        "comment": "ok",
+        "decided_at": "2026-12-07T08:10:35.518007+00:00",
+        "decision_id": "decision-51e6b0e078d748e19404948658d51d34",
         "document_id": "02006R0765-20261015",
         "fingerprint": "1c56ac6e778dbf58ec2aae4e45fb96fbca89ab623b644ca0ef6d9ec58685f7ee",
         "goods_scope_reviewed": true,
@@ -14,16 +14,16 @@
         "source_id": "eurlex"
       }
     ],
-    "expires_at": "2027-05-09T07:23:06.722854+00:00",
-    "issued_at": "2026-11-10T07:23:06.722854+00:00",
+    "expires_at": "2027-06-05T08:10:35.518007+00:00",
+    "issued_at": "2026-12-07T08:10:35.518007+00:00",
     "manifest_id": "santaric-owner-decisions",
     "revoked_decision_ids": [],
     "schema_version": 1,
-    "sequence": 4
+    "sequence": 5
   },
   "signature": {
     "algorithm": "Ed25519",
     "key_id": "ed25519-4cb8bab3c89c1b15",
-    "value": "VdScJrKzMD55NEmyg51oGFufhsQ1HD6vA7R2Hi4JEAwDWk0l2puL8cuWbJZ8kFE9dHOLKqRkzBG9B235PwiPAQ=="
+    "value": "0gn4KgF8ni8LCdV1XGrmCfk0gx1VyELDiNQ0Z2GId0vPFjhZ/6iaG8XW3aiiyiSCTgUAkoDj8cKtzzJneYlnCw=="
   }
 }
