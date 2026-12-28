@@ -5,5 +5,5 @@
   "sha256": "A24CC46C7234FFE63A38AC61014E074360C73CF8C03ADA144AC6526383D860F3",
   "message_ru": "Обновлены санкционные правила ЕС от 17 декабря 2026 года",
   "message_lv": "Atjaunināti ES sankciju noteikumi no 2026. gada 17. decembra",
-  "required": false
+  "required": true
 }
